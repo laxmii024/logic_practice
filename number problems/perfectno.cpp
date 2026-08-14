@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 
+//A number is a Perfect Number if the sum of its proper positive divisors equals the number itself.
 int main(){
     int num, sum = 0, digit;
     cout << "Enter the number: ";

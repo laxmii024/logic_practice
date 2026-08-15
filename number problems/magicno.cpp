@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 
+//A number is a Magic Number if you repeatedly add its digits until you get a single digit, and that final digit is 1.
 int main(){
     int num, sum = 0, digit;
     cout << "Enter the number: ";

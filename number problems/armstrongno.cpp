@@ -10,7 +10,7 @@ int main(){
     cout << "Enter the number: ";
     cin >> num;
     original = num; //as num is going to change
-    while(num != 0){ //we use while loop as we want to count each number
+    while(num != 0){ //we use while loop as we want to count each number 
         count++;
         num = num / 10;
     }

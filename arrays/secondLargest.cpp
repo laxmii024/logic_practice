@@ -4,17 +4,20 @@ using namespace std;
 int main(){
     int size = 5;
     int arr[size];
-    int first = arr[0];
-    
     cout << "Enter the array: ";
+    
     for(int i = 0; i < size; i++){
         cin >> arr[i];
-        if(arr[i] > first){
-            first = arr[i];
+    } 
+    
+    int first = arr[0];
+    for(int k = 0; k < size; k++){
+    if(arr[k] > first){
+            first = arr[k];
         }
     }
     int second = arr[0];
-    for(int j = 1; j < size; j++){
+    for(int j = 0; j < size; j++){
         if(arr[j] > second && arr[j] < first){
             second = arr[j];
         }
